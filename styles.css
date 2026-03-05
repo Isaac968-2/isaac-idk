@@ -1,0 +1,93 @@
+:root {
+    --bg-dark: #0a0b1e;
+    --neon-cyan: #00f2ff;
+    --deep-indigo: #4b0082;
+    --glass: rgba(255, 255, 255, 0.05);
+    --border-glass: rgba(0, 242, 255, 0.3);
+}
+
+* { box-sizing: border-box; font-family: 'Courier New', monospace; }
+
+body {
+    margin: 0;
+    background-color: var(--bg-dark);
+    color: var(--neon-cyan);
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+#particleCanvas {
+    position: fixed;
+    top: 0; left: 0; z-index: -1;
+}
+
+.glass-container {
+    width: 90%;
+    max-width: 1000px;
+    padding: 2rem;
+    z-index: 1;
+}
+
+.glass {
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--border-glass);
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+}
+
+/* Profile Section */
+.profile-card {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-bottom: 2px solid var(--neon-cyan);
+}
+
+.status-indicator {
+    font-size: 0.8rem;
+    animation: blink 1.5s infinite;
+}
+
+/* Grid System */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-5px); border-color: white; }
+
+/* Interactive Elements */
+input, button {
+    background: transparent;
+    border: 1px solid var(--neon-cyan);
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: var(--neon-cyan);
+    color: var(--bg-dark);
+    cursor: pointer;
+}
+
+.code-block {
+    background: #000;
+    font-size: 0.8rem;
+    padding: 10px;
+    margin-top: 15px;
+    border-left: 3px solid var(--deep-indigo);
+    color: #a0a0a0;
+}
+
+@keyframes blink { 50% { opacity: 0.3; } }

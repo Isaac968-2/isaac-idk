@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac Palomino | Developer Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="particleCanvas"></canvas>
+    
+    <main class="glass-container">
+        <header class="profile-card">
+            <div class="status-indicator">ONLINE</div>
+            <h1 id="userName" contenteditable="true">Isaac Palomino</h1>
+            <p>Grade: <span id="userGrade" contenteditable="true">12</span></p>
+            <small>Click text to edit • Autosaves to local storage</small>
+        </header>
+
+        <section class="grid">
+            <div class="card glass">
+                <h3>01. Fibonacci Generator</h3>
+                <div class="demo-area">
+                    <input type="number" id="fibInput" placeholder="Enter n (e.g. 5)">
+                    <button onclick="runFibonacci()">Execute</button>
+                    <div id="fibResult" class="result-box">Result: Waiting for input...</div>
+                </div>
+                <div class="code-block">
+                    <pre><code>
+def fib(n):
+    a, b = 0, 1
+    for _ in range(n):
+        yield a
+        a, b = b, a + b
+                    </code></pre>
+                </div>
+            </div>
+
+            <div class="card glass locked">
+                <h3>02. Data Analysis</h3>
+                <p>System Encrypted... Coming Soon</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
